@@ -29,3 +29,11 @@ Sort of.  If I remember correctly, there is a big mess of hand changes on the pr
 I hope we can find an accurate KA10 print set with all the ITS modifications.  There really was accurate documentation for each KA10 when we had the KA10s, but they're all gone now.  I'm not in the right place to look, and I'm also not in the same place as my personal copy (which is not at all accurate).
 
 By the way, I wasn't present when all these modifications were designed and implemented.  I know a good deal about them though, since I had to maintain them for several years.
+
+
+
+One more point.  This 1970 paging box was a separate bay, standing next to bay 1 of the KA (except on the AI machine where it stood next to bay 3 for some reason), containing about half a dozen wire wrap boards of TTL plus two DEC flip-chip racks full of Systems Concepts DEC<->TTL level converters and cable connectors.  From the 1985 standpoint, that seems like a real waste.  If I were doing it today, I would try to design something using today's TTL parts, packaged on double-height flip-chip modules, that would fit in the space where the relocate/protect logic goes that would do the whole job and wouldn't require level convertors. I'd probably try to use that TI 512-entry cache-directory chip, since with 256 system pages plus 256 user pages it would fit nicely.
+
+That would be easier and more elegant since you wouldn't need to change the cabling at all.  Of course there are still the various internal changes to the processor logic, which would be done by re-wire-wrapping the backplane and adding standard B-series flip-chip modules where necessary (there is probably enough spare space since that is how it was done at MIT).
+
+If your 1985-technology paging box didn't turn out 100% software compatible with the 1970-technology one, there is no harm done since ITS is already software compatible with three paging boxes and a fourth can be added as long as it only differs in detail and not in function (the bit layout of page table words, the exact way page faults are reported, the instructions to control the paging box, the size and organization of the associative memory could all be changed).
