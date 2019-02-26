@@ -1,0 +1,1 @@
+> These tapes contain software and information for the maintenance of the ITS operating system at the Royal Institute of Technology, Sweden.  ITS is distributed free by the Massachusetts Institute of Technology for non-profit, educational purposes only.  This software cannot be resold, and has no commercial value.
