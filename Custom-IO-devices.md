@@ -50,3 +50,5 @@ Custom I/O devices used with ITS.
 | 754 | |  Old Vidissector
 | 760 | | PDP-6 Temporary Direct Sense Hookups | ROUT, 340TIT, MLIFE, LD10, ITS, TECO, PORNIS
 | 764 | | Input Mux | DS SLAVE, FLIGHT
+
+Info from https://github.com/PDP-10/its/issues/1014.
