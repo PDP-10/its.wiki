@@ -4,7 +4,7 @@
 -- Getting Started
 
 ![](https://hack.org/mc/tmp/knight-console.jpg)
-![](http://world.std.com/~jdostale/kbd/Knight1.jpeg)
+![](https://user-images.githubusercontent.com/775050/53473095-cc97fa80-3a69-11e9-8a83-5eacfcc91daf.jpg)
 
 Tom Knight wrote:
 > Prof. John McCarthy was visiting faculty at MIT, probably in 1972. He was instrumental in pushing us to do a TV system.
