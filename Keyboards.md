@@ -7,5 +7,5 @@ SAIL keyboard.
 Knight keyboard.
 ![Knight keyboard](https://user-images.githubusercontent.com/775050/54031468-1f328e80-41af-11e9-9b1d-12eb21d26ff9.png)
 
-Knight keyboard.
+Kulp keyboard.
 ![Kulp keyboard](https://user-images.githubusercontent.com/775050/54031497-2fe30480-41af-11e9-9e7c-74982887a84d.png)
